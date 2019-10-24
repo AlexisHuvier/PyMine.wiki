@@ -4,7 +4,7 @@ Documentation Utilisateur
 -------------------------
 
 - [Comment installer et configurer un serveur PyMine ?](https://github.com/LavaPower/PyMine/wiki/Installation-et-Configuration-du-serveur)
-- Présentation du plugin du Essentials
+- [Présentation du plugin du Essentials](https://github.com/LavaPower/PyMine/wiki/Plugin-Essentials)
 
 Documentation Développeur
 -------------------------
