@@ -15,6 +15,8 @@ Configuration
 - "online_mode" : False si vous acceptez les versions crackés, sinon true
 - "max_players" : Nombre maximum de joueurs
 - "log_level" : Niveau des logs ("debug", "info", "warning", "error", "critical")
+- "port" : Port du serveur
+- "ip" : IP du serveur
 - plugins : Liste des dossiers des plugins contenant les "plugins.json"
 - messages : Liste des traductions des messages utilisés par le serveur
 - ops : Liste des ops du serveur
